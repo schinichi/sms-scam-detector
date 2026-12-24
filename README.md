@@ -7,10 +7,15 @@ mishra, sandhya; Soni, Devpriya (2022), “SMS PHISHING DATASET FOR MACHINE LEAR
 - 5,971 messages: 4,844 ham, 489 spam, 638 smishing
 - Task: scam (smishing = 1) vs not-scam (spam + ham = 0). 10.7% scam.
 
+## Results so far
+Baseline (TF-IDF + Logistic Regression): scam F1 0.819 (precision 0.722, recall 0.945) on a 584-message test set. Details in [results.md](results.md).
+
 ## Notes so far
-- Observation: smishing uses second-person words ("you", "your") more than spam (6.7% vs 3.9% of words), close to normal messages (5.4%). Scams may imitate personal messages.
+- Smishing uses second-person words ("you", "your") more than spam (6.7% vs 3.9% of words), close to normal messages (5.4%). Scams may imitate personal messages.
+- 140 duplicate messages removed before splitting; 95 were scams, which suggests scams are mass-sent as identical text.
+- The baseline's main confusion is scam vs ordinary spam: 35% of spam was flagged as scam, vs 0.4% of normal messages.
 
 ## Plan
-1. TF-IDF + Logistic Regression baseline
+1. ~~TF-IDF + Logistic Regression baseline~~ (done)
 2. Fine-tune DistilBERT
 3. Error analysis + test on Indian-style scam texts
