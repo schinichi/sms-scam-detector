@@ -15,6 +15,7 @@ Baseline (TF-IDF + Logistic Regression): scam F1 0.819 (precision 0.722, recall 
 - 140 duplicate messages removed before splitting; 95 were scams, which suggests scams are mass-sent as identical text.
 - The baseline's main confusion is scam vs ordinary spam: 35% of spam was flagged as scam, vs 0.4% of normal messages.
 - The baseline missed 3 of 55 test scams: two "missed call" lures that ask you to ring a number (no link or prize), and one premium-rate chat message with its number split by dots. That last one reads like ordinary spam, so the scam/spam line is fuzzy even in the human labels.
+- DistilBERT's tokeniser has no whole-word entry for Indian terms: "paytm" becomes pay + ##tm and "kyc" becomes ky + ##c, so the model must learn their meaning from the training data.
 
 ## Plan
 1. ~~TF-IDF + Logistic Regression baseline~~ (done)
