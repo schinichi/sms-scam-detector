@@ -1,0 +1,6 @@
+# Libraries used in the notebooks. Exact versions to be pinned in Week 4.
+pandas
+scikit-learn
+numpy
+torch
+transformers
