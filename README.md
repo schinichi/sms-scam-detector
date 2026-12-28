@@ -17,6 +17,12 @@ Baseline (TF-IDF + Logistic Regression): scam F1 0.819 (precision 0.722, recall 
 - The baseline missed 3 of 55 test scams: two "missed call" lures that ask you to ring a number (no link or prize), and one premium-rate chat message with its number split by dots. That last one reads like ordinary spam, so the scam/spam line is fuzzy even in the human labels.
 - DistilBERT's tokeniser has no whole-word entry for Indian terms: "paytm" becomes pay + ##tm and "kyc" becomes ky + ##c, so the model must learn their meaning from the training data.
 
+## Limitations 
+- Small test set: 55 scams, so each missed scam moves recall by about 2 points.
+- Labels: the scam/spam line is fuzzy even in the human labels (e.g. a premium-rate chat message labelled smishing).
+- English only. Some Indian content is in the training data (e.g. "paytm"), so the later Indian-style test is not fully out of domain.
+- The dataset was published in 2022; scam styles change quickly.
+  
 ## Plan
 1. ~~TF-IDF + Logistic Regression baseline~~ (done)
 2. Fine-tune DistilBERT
