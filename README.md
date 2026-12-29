@@ -17,6 +17,14 @@ Baseline (TF-IDF + Logistic Regression): scam F1 0.819 (precision 0.722, recall 
 - The baseline missed 3 of 55 test scams: two "missed call" lures that ask you to ring a number (no link or prize), and one premium-rate chat message with its number split by dots. That last one reads like ordinary spam, so the scam/spam line is fuzzy even in the human labels.
 - DistilBERT's tokeniser has no whole-word entry for Indian terms: "paytm" becomes pay + ##tm and "kyc" becomes ky + ##c, so the model must learn their meaning from the training data.
 
+## How to run
+1. Download the dataset from [Mendeley Data](https://data.mendeley.com/datasets/f45bkkt8pr/1) (CC BY 4.0) and save the CSV in Google Drive as `MyDrive/sms-scam/sms_phishing.csv`.
+2. Open the notebooks in Google Colab, in order:
+   - `01_data.ipynb`: load the data, add scam labels, explore
+   - `02_baseline.ipynb`: remove duplicates, split 80/10/10, TF-IDF + Logistic Regression baseline (saves `train/val/test.csv` to Drive)
+   - `03_distilbert.ipynb`: DistilBERT (in progress)
+3. Libraries are listed in `requirements.txt` (all preinstalled in Colab).
+
 ## Limitations 
 - Small test set: 55 scams, so each missed scam moves recall by about 2 points.
 - Labels: the scam/spam line is fuzzy even in the human labels (e.g. a premium-rate chat message labelled smishing).
