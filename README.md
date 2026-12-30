@@ -2,6 +2,9 @@
 
 Learning project (Dec 2026 – Jan 2027): can a model tell SMS scams (smishing) apart from ordinary spam and normal messages? Work in progress.
 
+## Motivation
+Scam text messages (smishing) try to get people to click a link, call a number or share details. The best-known SMS dataset labels scams and ordinary adverts alike as "spam", yet a scam does far more harm than an advert. This project asks whether a model can tell scams apart from ordinary spam, and where it fails. It also tests the model on hand-written Indian-style scams (KYC updates, parcel and electricity-bill alerts) to see how well it carries over. It builds on my MTech thesis on social-engineering scams.
+
 ## Data
 mishra, sandhya; Soni, Devpriya (2022), “SMS PHISHING DATASET FOR MACHINE LEARNING AND PATTERN RECOGNITION”, Mendeley Data, V1, doi: 10.17632/f45bkkt8pr.1
 - 5,971 messages: 4,844 ham, 489 spam, 638 smishing
