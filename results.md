@@ -15,4 +15,9 @@ Test set: 584 messages (55 scam). Stratified 80/10/10 split, seed 42, after remo
 
 ## Data notes
 - 140 duplicates removed before splitting; 95 were scams (68% of duplicates vs 10.7% of the data), which suggests scams are mass-sent as identical text.
-- The data includes some Indian content (e.g. "paytm"), so the later Indian-style test is not fully out of domain. 
+- The data includes some Indian content (e.g. "paytm"), so the later Indian-style test is not fully out of domain.
+
+## DistilBERT setup (in progress)
+- Model: `distilbert-base-uncased` (WordPiece tokeniser, 30,522-piece vocabulary).
+- Same train/val/test split as the baseline, loaded from the saved files.
+- Max length 256 tokens: the longest message is 238 tokens (train), 101 (val) and 221 (test), so no message is cut.
