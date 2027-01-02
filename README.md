@@ -38,3 +38,7 @@ Baseline (TF-IDF + Logistic Regression): scam F1 0.819 (precision 0.722, recall 
 1. ~~TF-IDF + Logistic Regression baseline~~ (done)
 2. Fine-tune DistilBERT
 3. Error analysis + test on Indian-style scam texts
+
+## References
+- Sanh, V., Debut, L., Chaumond, J. & Wolf, T. (2019). DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter. arXiv:1910.01108.
+- Dataset: see the Data section above (Mishra & Soni, 2022, CC BY 4.0).
